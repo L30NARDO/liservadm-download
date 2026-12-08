@@ -1,12 +1,12 @@
-version: 0.1.10
+version: 0.2.0
 files:
-  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-linux-arm64.AppImage
-    sha512: BuVcBPYE2k6a5VuvRUkSmBVzurv8AaiXfqmD9GHe19m5SsNNpxaAtt1QE+c2g4gJ9GLiyZvAjaCalqWPPsZywQ==
-    size: 124794386
-    blockMapSize: 131422
-  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-linux-arm64.deb
-    sha512: NDCVuw9uIytQf6BYUl5GUFNwbmN+4cWrQw+6dgjHFhoAOTxzDY1jJ6m5gmyncJIvKH6F2qebPCdS6Q3afUBrRQ==
-    size: 79311438
-path: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-linux-arm64.AppImage
-sha512: BuVcBPYE2k6a5VuvRUkSmBVzurv8AaiXfqmD9GHe19m5SsNNpxaAtt1QE+c2g4gJ9GLiyZvAjaCalqWPPsZywQ==
-releaseDate: '2026-11-11T14:54:19.402Z'
+  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-linux-arm64.AppImage
+    sha512: rJ0ONYjwbL6JyINfSlGda7TThOqjPtPtgxUmpUIsGAOuEI7axOJD8tXmMjhF1lEJh5A8W1B8qQgFqVHHKPwtIg==
+    size: 124810561
+    blockMapSize: 131213
+  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-linux-arm64.deb
+    sha512: bB+VyQIkKRrnb0/IZp+vyo2bSC/iX64tBxLkVAxVekI3TLZ9JkWiwCDPoWQa7hRnkR5+ghwpoMpQKQ6uccOTpA==
+    size: 79283712
+path: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-linux-arm64.AppImage
+sha512: rJ0ONYjwbL6JyINfSlGda7TThOqjPtPtgxUmpUIsGAOuEI7axOJD8tXmMjhF1lEJh5A8W1B8qQgFqVHHKPwtIg==
+releaseDate: '2026-12-08T18:48:13.869Z'

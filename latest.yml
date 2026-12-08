@@ -1,8 +1,8 @@
-version: 0.1.10
+version: 0.2.0
 files:
-  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-win-x64.exe
-    sha512: 7sS2QKsCx2h3O7SHbyG6EyHJtlVan7x6MEMeUb0PTBfGiF5E6cQxaeQzVUa7m18tqhvmPPdUGVnPqLR+BB2jHQ==
-    size: 92187801
-path: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-win-x64.exe
-sha512: 7sS2QKsCx2h3O7SHbyG6EyHJtlVan7x6MEMeUb0PTBfGiF5E6cQxaeQzVUa7m18tqhvmPPdUGVnPqLR+BB2jHQ==
-releaseDate: '2026-11-11T14:52:52.119Z'
+  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-win-x64.exe
+    sha512: dWHRHaMiAtZQoFkFSJpgwcGgwfVbCAjeBURJPONHaJ/SByN7xi7TY4VIljZ9XNYQ8ndrWOARfPCNBcHp2PCKjQ==
+    size: 92201332
+path: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-win-x64.exe
+sha512: dWHRHaMiAtZQoFkFSJpgwcGgwfVbCAjeBURJPONHaJ/SByN7xi7TY4VIljZ9XNYQ8ndrWOARfPCNBcHp2PCKjQ==
+releaseDate: '2026-12-08T18:46:31.875Z'

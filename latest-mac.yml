@@ -1,17 +1,17 @@
-version: 0.1.10
+version: 0.2.0
 files:
-  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-mac-arm64.zip
-    sha512: qFdxVFXk0Nb4CJ6VrY3T0LT/NGupkG5tQYx/cQg0e8FZS0h8VSBp9MXd9NPZbeJNRUAMhd8QLWRxrL4Sadbwyw==
-    size: 109141158
-  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-mac-x64.zip
-    sha512: W3wftUJfBHtys1lIMcqhBwoT3fg2YyehNMAdjjSetjlut/emHdmmN6qS5ZrbMvuKpqVvLF008MKHU3Lff6dMrg==
-    size: 116022523
-  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-mac-x64.dmg
-    sha512: u9HGHSegOIoqNjOTPSc3CZsUm0TRZV5EQHLYy0gp6mXVuaTHjYDsP1mW/YETZVxuogMWXTch/4UBBNeQjC0xfg==
-    size: 120135778
-  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-mac-arm64.dmg
-    sha512: MFuwhcxbcOSjaryWWt3beEpaH4TPprZ+c1hMDZa2PwQ/ux3tiJu+G9yR19mqKJpPc2etHNShgZ3DOFbjSUxOOg==
-    size: 113287079
-path: https://github.com/L30NARDO/liservadm-download/releases/download/v0.1.10/LiServAdm-0.1.10-mac-arm64.zip
-sha512: qFdxVFXk0Nb4CJ6VrY3T0LT/NGupkG5tQYx/cQg0e8FZS0h8VSBp9MXd9NPZbeJNRUAMhd8QLWRxrL4Sadbwyw==
-releaseDate: '2026-11-11T14:52:49.091Z'
+  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-mac-x64.zip
+    sha512: hQE+D1pEuGX3oRf63RfF0DfSTlFx9LwFNe/O0t6XJC7Quy4VpkDXAX1q61+tMvke6aB+NT0aj5qHdZh6sgkcTw==
+    size: 116041304
+  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-mac-arm64.zip
+    sha512: k5WC3gNomjg+jnWxOIxaUTgRMSHNYpg+FaIAu3aCPA0HxzTIQJebj2QJ64YTwNRNUMgAAXaechKYsFMEILro4g==
+    size: 109159931
+  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-mac-x64.dmg
+    sha512: hJ85eaUoocivqFRoXpdFOWaphMU5Kzv4ENGX5+HM8gQRt7io+7Iaelo+7ODoCQnfS+PM2sFfcC0k5+KeCHA+2A==
+    size: 120170058
+  - url: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-mac-arm64.dmg
+    sha512: TpFOTWnaKFzg1oM4702OVaxFp+W6dLNGAyXbXZMGRUL2JoEywMSAXw8OEYSnkCg2Y+gnKtABQ0/RVV9Ce57d3w==
+    size: 113301762
+path: https://github.com/L30NARDO/liservadm-download/releases/download/v0.2.0/LiServAdm-0.2.0-mac-x64.zip
+sha512: hQE+D1pEuGX3oRf63RfF0DfSTlFx9LwFNe/O0t6XJC7Quy4VpkDXAX1q61+tMvke6aB+NT0aj5qHdZh6sgkcTw==
+releaseDate: '2026-12-08T18:50:35.168Z'
